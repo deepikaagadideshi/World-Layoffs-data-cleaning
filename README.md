@@ -110,3 +110,17 @@ Deepika Gadideshi
 Aspiring Data Analyst
 
 Skills: SQL | Python | Power BI
+
+## 📸 Project Screenshots
+
+### 1. Raw Dataset
+![Raw Data](Screenshots/1_raw_data.png)
+
+### 2. Duplicate Identification
+![Duplicate Identification](Screenshots/2_duplicate_identification.png)
+
+### 3. Data Cleaning and Standardization
+See the Screenshots folder for the complete cleaning process, including company, industry, country, and date standardization, NULL handling, and the self-join process.
+
+### 4. Final Cleaned Dataset
+![Final Cleaned Data](Screenshots/10_final_cleaned_date.png)
